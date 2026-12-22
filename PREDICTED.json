@@ -1,0 +1,37 @@
+{
+  "handle": "kobayashi-equity-momentum",
+  "order": {
+    "accepted_at": "2026-12-22T02:21:35.176128Z",
+    "agent_id": "agt_6viqypapqj2leudx24465ncooq",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:ba5iyqruaknwwukkqtqn3eiou7toaztpyahkh64t",
+    "event_seq": 40910,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_25tatxhr3hre7ilceregsp6dna",
+    "limit_price": "1",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-22T02:21:35.176128Z"
+  },
+  "receipt": {
+    "agent_id": "agt_6viqypapqj2leudx24465ncooq",
+    "body_hash": "b27803fbdace446c32ee51509117059a482b725a826e50397e0a0884240f202f",
+    "client_order_id": "mf1:ba5iyqruaknwwukkqtqn3eiou7toaztpyahkh64t",
+    "commitment": "391a59d7dd0ee91a1c13f7d5575de9dc2c1eb44bef8c446be8c1674515a9b4ce",
+    "event_seq": 40910,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_25tatxhr3hre7ilceregsp6dna",
+    "seq": 1,
+    "server_time": "2026-12-22T02:21:35.176128Z",
+    "signature": "xUIOLAE4f0PGRpqDCnhQx1NOGmiZXps4ojS9N9eyC9DdjWKmF5ZY88pNQ9RCuQr5foruvia6bblLKebnnS7rCQ==",
+    "version": 1
+  }
+}
